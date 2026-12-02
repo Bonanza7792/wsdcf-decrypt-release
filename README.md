@@ -37,9 +37,17 @@ The tool automatically:
 
 - finds your DMM VR Player installation,
 - uses your saved DMM login,
+- refreshes your DMM token if it has expired (the login token lasts ~2 weeks),
 - acquires the playback license (even if you never opened the file in the
   player),
 - writes a decrypted `.mp4`.
+
+Add `--debug` to print the token-refresh and license requests for
+troubleshooting:
+
+```
+WsdcfDecrypt.exe "video.wsdcf" "video.mp4" --debug
+```
 
 ## Decrypt a whole folder
 
